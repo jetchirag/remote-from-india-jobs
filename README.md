@@ -9,14 +9,14 @@ Every role comes straight from company career pages, and the list is checked eve
 Missing a company? [Request it](https://instantjobsalert.com/companies?utm_source=github&utm_campaign=remote-from-india-jobs). This list is generated automatically, so pull requests that add or edit roles can't be merged.
 
 <!-- JOBS:START -->
-Last updated: 28 Nov 2026, 16:08 IST
+Last updated: 29 Nov 2026, 00:22 IST
 
 | Company | Role | Location | Found | Apply |
 | --- | --- | --- | --- | --- |
-| [Atlassian](https://instantjobsalert.com/companies/atlassian) | Senior Frontend Software Engineer | Remote - India - Remote, Remote - Remote | 18h ago | [Apply](https://instantjobsalert.com/go/355261?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Atlassian](https://instantjobsalert.com/companies/atlassian) | Senior Backend Software Engineer | Bengaluru - India - Bengaluru, 560071 India, Remote - Remote | 18h ago | [Apply](https://instantjobsalert.com/go/355260?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Akamai](https://instantjobsalert.com/companies/akamai) | Senior Software Engineer | India (remote) | 23h ago | [Apply](https://instantjobsalert.com/go/353010?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Akamai](https://instantjobsalert.com/companies/akamai) | Software Engineer | India (remote) | 23h ago | [Apply](https://instantjobsalert.com/go/352883?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Atlassian](https://instantjobsalert.com/companies/atlassian) | Senior Frontend Software Engineer | Remote - India - Remote, Remote - Remote | 1d ago | [Apply](https://instantjobsalert.com/go/355261?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Atlassian](https://instantjobsalert.com/companies/atlassian) | Senior Backend Software Engineer | Bengaluru - India - Bengaluru, 560071 India, Remote - Remote | 1d ago | [Apply](https://instantjobsalert.com/go/355260?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Akamai](https://instantjobsalert.com/companies/akamai) | Senior Software Engineer | India (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/353010?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Akamai](https://instantjobsalert.com/companies/akamai) | Software Engineer | India (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/352883?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [WNS](https://instantjobsalert.com/companies/wns) | Consultant - GenAI Application Development & Python | Gurgaon, HR, in (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/352491?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Akamai](https://instantjobsalert.com/companies/akamai) | Software Development Engineer in Test II | India (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/352318?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Akamai](https://instantjobsalert.com/companies/akamai) | Senior Software Development Engineer in Test | India (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/352235?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
@@ -24,10 +24,10 @@ Last updated: 28 Nov 2026, 16:08 IST
 | [Weave](https://instantjobsalert.com/companies/weave) | Senior Frontend Engineer | India (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/350239?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Akamai](https://instantjobsalert.com/companies/akamai) | Senior Site Reliability Engineer | India (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/350120?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Akamai](https://instantjobsalert.com/companies/akamai) | Software Development Engineer in Test | India (remote) | 1d ago | 🔒 Closed |
-| [Juniper Square](https://instantjobsalert.com/companies/juniper-square) | Senior Technical Lead - Bangalore | Bangalore Office | 1d ago | [Apply](https://instantjobsalert.com/go/333672?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Akamai](https://instantjobsalert.com/companies/akamai) | Principal Software Engineer | India (remote) | 1d ago | 🔒 Closed |
-| [GitLab](https://instantjobsalert.com/companies/gitlab) | Intermediate Data Engineer | Bangalore, India | 1d ago | 🔒 Closed |
-| [WNS](https://instantjobsalert.com/companies/wns) | Consultant - GenAI Application Development | Gurgaon, HR, in (remote) | 1d ago | 🔒 Closed |
+| [Juniper Square](https://instantjobsalert.com/companies/juniper-square) | Senior Technical Lead - Bangalore | Bangalore Office | 2d ago | [Apply](https://instantjobsalert.com/go/333672?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Akamai](https://instantjobsalert.com/companies/akamai) | Principal Software Engineer | India (remote) | 2d ago | 🔒 Closed |
+| [GitLab](https://instantjobsalert.com/companies/gitlab) | Intermediate Data Engineer | Bangalore, India | 2d ago | 🔒 Closed |
+| [WNS](https://instantjobsalert.com/companies/wns) | Consultant - GenAI Application Development | Gurgaon, HR, in (remote) | 2d ago | 🔒 Closed |
 | [FourKites](https://instantjobsalert.com/companies/fourkites) | Senior Data Scientist | Chennai or Remote, India | 2d ago | [Apply](https://instantjobsalert.com/go/330728?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Atlan](https://instantjobsalert.com/companies/atlan) | AI Native Builder - Frontend | India (remote) | 2d ago | [Apply](https://instantjobsalert.com/go/330342?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [ShipBob](https://instantjobsalert.com/companies/shipbob) | Software Development Engineer I | Remote - India | 2d ago | 🔒 Closed |
@@ -37,16 +37,15 @@ Last updated: 28 Nov 2026, 16:08 IST
 | [Atlassian](https://instantjobsalert.com/companies/atlassian) | Principal Forward Deployed Product Manager | Remote - India - Remote, Remote - Remote | 2d ago | [Apply](https://instantjobsalert.com/go/329412?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Akamai](https://instantjobsalert.com/companies/akamai) | Software Engineer II | India (remote) | 2d ago | 🔒 Closed |
 | [Akamai](https://instantjobsalert.com/companies/akamai) | Senior II Software Engineer | India (remote) | 2d ago | 🔒 Closed |
-| [Atlassian](https://instantjobsalert.com/companies/atlassian) | Principal Software Engineer - Trusted Data Platform | Bengaluru - India - Bengaluru, 560071 India, Remote - Remote | 2d ago | [Apply](https://instantjobsalert.com/go/324439?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Nagarro](https://instantjobsalert.com/companies/nagarro) | Senior Staff Engineer (AEM Developer) | Remote, in | 2d ago | [Apply](https://instantjobsalert.com/go/324020?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Samsara](https://instantjobsalert.com/companies/samsara) | Senior Software Engineer II | Bengaluru - BLR1 | 2d ago | [Apply](https://instantjobsalert.com/go/323840?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [CodeRabbit](https://instantjobsalert.com/companies/coderabbit) | Senior Software Engineer - Backend | Bengaluru (remote) | 2d ago | [Apply](https://instantjobsalert.com/go/323274?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Akamai](https://instantjobsalert.com/companies/akamai) | Site Reliability Engineer II | India (remote) | 3d ago | 🔒 Closed |
+| [Atlassian](https://instantjobsalert.com/companies/atlassian) | Principal Software Engineer - Trusted Data Platform | Bengaluru - India - Bengaluru, 560071 India, Remote - Remote | 3d ago | [Apply](https://instantjobsalert.com/go/324439?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Nagarro](https://instantjobsalert.com/companies/nagarro) | Senior Staff Engineer (AEM Developer) | Remote, in | 3d ago | [Apply](https://instantjobsalert.com/go/324020?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Samsara](https://instantjobsalert.com/companies/samsara) | Senior Software Engineer II | Bengaluru - BLR1 | 3d ago | [Apply](https://instantjobsalert.com/go/323840?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [CodeRabbit](https://instantjobsalert.com/companies/coderabbit) | Senior Software Engineer - Backend | Bengaluru (remote) | 3d ago | [Apply](https://instantjobsalert.com/go/323274?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Endava](https://instantjobsalert.com/companies/endava) | SAP Extended Warehouse Management (EWM) SME | Bengaluru, Karnataka, in (remote) | 3d ago | [Apply](https://instantjobsalert.com/go/320755?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Atlassian](https://instantjobsalert.com/companies/atlassian) | Principal Data Platform Engineer | Remote - India - Remote, Remote - Remote, Bengaluru - India - Bengaluru, 560071 India | 4d ago | [Apply](https://instantjobsalert.com/go/249217?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Staff Data Engineer , India | Bangalore, India - Remote | 4d ago | [Apply](https://instantjobsalert.com/go/146061?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Nvidia](https://instantjobsalert.com/companies/nvidia) | Senior DevOps Engineer | India, Remote | 4d ago | [Apply](https://instantjobsalert.com/go/145610?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [SiteMinder](https://instantjobsalert.com/companies/siteminder) | Data Engineer | Pune (remote) | 4d ago | 🔒 Closed |
+| [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Staff Data Engineer , India | Bangalore, India - Remote | 5d ago | [Apply](https://instantjobsalert.com/go/146061?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Nvidia](https://instantjobsalert.com/companies/nvidia) | Senior DevOps Engineer | India, Remote | 5d ago | [Apply](https://instantjobsalert.com/go/145610?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [SiteMinder](https://instantjobsalert.com/companies/siteminder) | Data Engineer | Pune (remote) | 5d ago | 🔒 Closed |
 | [Zimperium](https://instantjobsalert.com/companies/zimperium) | Site Reliability Engineer - Bangalore, India (Hybrid) | India (Remote) | 6d ago | [Apply](https://instantjobsalert.com/go/79144?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Zimperium](https://instantjobsalert.com/companies/zimperium) | AI Software Engineer (DevOps) - Bangalore, India | India (Remote) | 6d ago | [Apply](https://instantjobsalert.com/go/79129?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [YipitData](https://instantjobsalert.com/companies/yipitdata) | Senior Software Engineer | India Remote | 6d ago | [Apply](https://instantjobsalert.com/go/78140?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
@@ -148,7 +147,6 @@ Last updated: 28 Nov 2026, 16:08 IST
 | [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Staff Software Engineer (Device Management / MDM) - India | Bangalore, India - Remote | 6d ago | [Apply](https://instantjobsalert.com/go/42055?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Staff Engineer, Cloud Platform - India | Bangalore, India - Remote | 6d ago | [Apply](https://instantjobsalert.com/go/42054?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Senior Software Engineer - Privileged Access Management (PAM / IAM)- India | Bangalore, India - Remote | 6d ago | [Apply](https://instantjobsalert.com/go/42052?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Senior Site Reliability Engineer - India | Bangalore, India - Remote | 6d ago | 🔒 Closed |
 | [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Senior Manager, Data Engineering - India | Bangalore, India - Remote | 6d ago | [Apply](https://instantjobsalert.com/go/42049?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [JumpCloud](https://instantjobsalert.com/companies/jumpcloud) | Principal Cloud Platform Engineer - India | Bangalore, India - Remote | 6d ago | [Apply](https://instantjobsalert.com/go/42045?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [Globalization Partners](https://instantjobsalert.com/companies/globalization-partners) | Staff AI Engineer | India (Remote-First) | 6d ago | [Apply](https://instantjobsalert.com/go/36322?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
@@ -214,14 +212,14 @@ Last updated: 28 Nov 2026, 16:08 IST
 | [Articul8](https://instantjobsalert.com/companies/articul8) | Applied AI Researcher (India) | India, Bengaluru (remote) | 6d ago | [Apply](https://instantjobsalert.com/go/11865?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [AlphaSense](https://instantjobsalert.com/companies/alphasense) | Staff Software Engineer, QE | Remote - India | 6d ago | [Apply](https://instantjobsalert.com/go/6740?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 | [AlphaSense](https://instantjobsalert.com/companies/alphasense) | Senior Engineering Manager - Product Platforms | Remote - India | 6d ago | [Apply](https://instantjobsalert.com/go/6703?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [OpenAI](https://instantjobsalert.com/companies/openai) | Manager, Applied AI Architect (India) | Bangalore - Remote | 6d ago | [Apply](https://instantjobsalert.com/go/1513?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [OpenAI](https://instantjobsalert.com/companies/openai) | Applied AI Engineer, Partner - AWS | Bangalore - Remote, Mumbai, India, Delhi, India | 6d ago | [Apply](https://instantjobsalert.com/go/1186?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [OpenAI](https://instantjobsalert.com/companies/openai) | Applied AI Architect | Delhi, India, Mumbai, India, Bangalore - Remote | 6d ago | [Apply](https://instantjobsalert.com/go/1045?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Databricks](https://instantjobsalert.com/companies/databricks) | Staff Forward Deployed Engineer | Remote - India | 6d ago | [Apply](https://instantjobsalert.com/go/3309?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Databricks](https://instantjobsalert.com/companies/databricks) | Manager, Forward Deployed Engineering | Remote - India | 6d ago | [Apply](https://instantjobsalert.com/go/2796?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Airbnb](https://instantjobsalert.com/companies/airbnb) | Systems Engineer, Tech Foundations (Jira cloud) | Remote - Bangalore, India | 6d ago | [Apply](https://instantjobsalert.com/go/377?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Airbnb](https://instantjobsalert.com/companies/airbnb) | Senior Staff Software Engineer, Payments | Remote - Bengaluru, India | 6d ago | [Apply](https://instantjobsalert.com/go/342?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
-| [Notion](https://instantjobsalert.com/companies/notion) | Forward Deployed Engineer, India | Hyderabad, India (remote) | 6d ago | [Apply](https://instantjobsalert.com/go/461?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [OpenAI](https://instantjobsalert.com/companies/openai) | Manager, Applied AI Architect (India) | Bangalore - Remote | 7d ago | [Apply](https://instantjobsalert.com/go/1513?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [OpenAI](https://instantjobsalert.com/companies/openai) | Applied AI Engineer, Partner - AWS | Bangalore - Remote, Mumbai, India, Delhi, India | 7d ago | [Apply](https://instantjobsalert.com/go/1186?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [OpenAI](https://instantjobsalert.com/companies/openai) | Applied AI Architect | Delhi, India, Mumbai, India, Bangalore - Remote | 7d ago | [Apply](https://instantjobsalert.com/go/1045?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Databricks](https://instantjobsalert.com/companies/databricks) | Staff Forward Deployed Engineer | Remote - India | 7d ago | [Apply](https://instantjobsalert.com/go/3309?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Databricks](https://instantjobsalert.com/companies/databricks) | Manager, Forward Deployed Engineering | Remote - India | 7d ago | [Apply](https://instantjobsalert.com/go/2796?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Airbnb](https://instantjobsalert.com/companies/airbnb) | Systems Engineer, Tech Foundations (Jira cloud) | Remote - Bangalore, India | 7d ago | [Apply](https://instantjobsalert.com/go/377?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Airbnb](https://instantjobsalert.com/companies/airbnb) | Senior Staff Software Engineer, Payments | Remote - Bengaluru, India | 7d ago | [Apply](https://instantjobsalert.com/go/342?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
+| [Notion](https://instantjobsalert.com/companies/notion) | Forward Deployed Engineer, India | Hyderabad, India (remote) | 7d ago | [Apply](https://instantjobsalert.com/go/461?c=github&utm_source=github&utm_campaign=remote-from-india-jobs) |
 
 Roles that leave this table are kept in the [archive](archive/).
 <!-- JOBS:END -->
