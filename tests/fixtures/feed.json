@@ -1,0 +1,36 @@
+{
+  "list": "india-tech-product-company-jobs",
+  "generated_at": "2026-11-27T08:30:00Z",
+  "jobs": [
+    {
+      "company": "Acme Labs",
+      "title": "Backend Engineer | Payments",
+      "location": "Bengaluru, India",
+      "is_remote": false,
+      "first_seen_at": "2026-11-27T06:15:00Z",
+      "closed_at": null,
+      "apply_url": "https://instantjobsalert.com/go/101?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+      "company_page_url": "https://instantjobsalert.com/companies/acme-labs"
+    },
+    {
+      "company": "Nimbus",
+      "title": "Site Reliability Engineer",
+      "location": "India",
+      "is_remote": true,
+      "first_seen_at": "2026-11-27T08:10:00Z",
+      "closed_at": null,
+      "apply_url": "https://instantjobsalert.com/go/102?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+      "company_page_url": "https://instantjobsalert.com/companies/nimbus"
+    },
+    {
+      "company": "Orbit",
+      "title": "Data Engineer",
+      "location": "Pune, India",
+      "is_remote": false,
+      "first_seen_at": "2026-11-24T05:00:00Z",
+      "closed_at": "2026-11-26T09:00:00Z",
+      "apply_url": "https://instantjobsalert.com/go/103?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+      "company_page_url": "https://instantjobsalert.com/companies/orbit"
+    }
+  ]
+}
