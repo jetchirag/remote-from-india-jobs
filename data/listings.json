@@ -53,23 +53,13 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352318?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-29T04:51:14Z",
    "company": "Akamai",
    "company_page_url": "https://instantjobsalert.com/companies/akamai",
    "first_seen_at": "2026-11-27T09:48:44Z",
    "is_remote": true,
    "location": "India",
    "title": "Software Development Engineer in Test II"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/352235?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "Akamai",
-   "company_page_url": "https://instantjobsalert.com/companies/akamai",
-   "first_seen_at": "2026-11-27T09:35:54Z",
-   "is_remote": true,
-   "location": "India",
-   "title": "Senior Software Development Engineer in Test"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/350444?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
@@ -100,6 +90,16 @@
    "is_remote": true,
    "location": "India",
    "title": "Senior Site Reliability Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/343404?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
+   "closed_at": null,
+   "company": "Akamai",
+   "company_page_url": "https://instantjobsalert.com/companies/akamai",
+   "first_seen_at": "2026-11-27T06:18:14Z",
+   "is_remote": true,
+   "location": "India",
+   "title": "Senior Software Development Engineer in Test"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/343286?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
@@ -320,16 +320,6 @@
    "is_remote": true,
    "location": "India, Remote",
    "title": "Senior DevOps Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/145538?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-26T07:52:09Z",
-   "company": "SiteMinder",
-   "company_page_url": "https://instantjobsalert.com/companies/siteminder",
-   "first_seen_at": "2026-11-23T13:39:36Z",
-   "is_remote": true,
-   "location": "Pune",
-   "title": "Data Engineer"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/79144?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
@@ -1012,16 +1002,6 @@
    "title": "Data Engineer II"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/50114?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-26T08:34:10Z",
-   "company": "Netomi",
-   "company_page_url": "https://instantjobsalert.com/companies/netomi",
-   "first_seen_at": "2026-11-22T00:14:26Z",
-   "is_remote": true,
-   "location": "Remote - India",
-   "title": "Agentic Engineer Level II/III"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/49984?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
    "closed_at": null,
    "company": "NETGEAR",
@@ -1372,16 +1352,6 @@
    "title": "Staff AI Engineer"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/36303?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-26T05:40:19Z",
-   "company": "Globalization Partners",
-   "company_page_url": "https://instantjobsalert.com/companies/globalization-partners",
-   "first_seen_at": "2026-11-21T23:13:46Z",
-   "is_remote": true,
-   "location": "India (Remote-First)",
-   "title": "Software Engineer II"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/36302?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
    "closed_at": null,
    "company": "Globalization Partners",
@@ -1390,16 +1360,6 @@
    "is_remote": true,
    "location": "India (Remote-First)",
    "title": "Software Architect - Data Platform"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/36301?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-26T05:12:34Z",
-   "company": "Globalization Partners",
-   "company_page_url": "https://instantjobsalert.com/companies/globalization-partners",
-   "first_seen_at": "2026-11-21T23:13:46Z",
-   "is_remote": true,
-   "location": "India (Remote-First)",
-   "title": "Senior Software Engineer"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/36294?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
