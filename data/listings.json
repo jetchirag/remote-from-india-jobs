@@ -2,6 +2,16 @@
  "list": "remote-from-india-jobs",
  "rows": [
   {
+   "apply_url": "https://instantjobsalert.com/go/358131?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
+   "closed_at": null,
+   "company": "Akamai",
+   "company_page_url": "https://instantjobsalert.com/companies/akamai",
+   "first_seen_at": "2026-11-30T05:38:29Z",
+   "is_remote": true,
+   "location": "India",
+   "title": "Manager Engineering"
+  },
+  {
    "apply_url": "https://instantjobsalert.com/go/355261?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
    "closed_at": null,
    "company": "Atlassian",
@@ -33,7 +43,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352883?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-29T22:59:09Z",
+   "closed_at": null,
    "company": "Akamai",
    "company_page_url": "https://instantjobsalert.com/companies/akamai",
    "first_seen_at": "2026-11-27T11:01:42Z",
@@ -60,6 +70,16 @@
    "is_remote": true,
    "location": "India",
    "title": "Software Development Engineer in Test II"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/352235?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
+   "closed_at": null,
+   "company": "Akamai",
+   "company_page_url": "https://instantjobsalert.com/companies/akamai",
+   "first_seen_at": "2026-11-27T09:35:54Z",
+   "is_remote": true,
+   "location": "India",
+   "title": "Senior Software Development Engineer in Test"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/350444?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
@@ -92,16 +112,6 @@
    "title": "Senior Site Reliability Engineer"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/343404?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "Akamai",
-   "company_page_url": "https://instantjobsalert.com/companies/akamai",
-   "first_seen_at": "2026-11-27T06:18:14Z",
-   "is_remote": true,
-   "location": "India",
-   "title": "Senior Software Development Engineer in Test"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/343286?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
    "closed_at": "2026-11-27T10:50:31Z",
    "company": "Akamai",
@@ -120,26 +130,6 @@
    "is_remote": false,
    "location": "Bangalore Office",
    "title": "Senior Technical Lead - Bangalore"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/333490?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-27T04:47:39Z",
-   "company": "Akamai",
-   "company_page_url": "https://instantjobsalert.com/companies/akamai",
-   "first_seen_at": "2026-11-26T16:34:01Z",
-   "is_remote": true,
-   "location": "India",
-   "title": "Principal Software Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/331515?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-27T07:27:29Z",
-   "company": "WNS",
-   "company_page_url": "https://instantjobsalert.com/companies/wns",
-   "first_seen_at": "2026-11-26T11:22:59Z",
-   "is_remote": true,
-   "location": "Gurgaon, HR, in",
-   "title": "Consultant - GenAI Application Development"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/330728?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
@@ -240,6 +230,16 @@
    "is_remote": true,
    "location": "Remote, in",
    "title": "Senior Staff Engineer (AEM Developer)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/323846?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
+   "closed_at": null,
+   "company": "Atlassian",
+   "company_page_url": "https://instantjobsalert.com/companies/atlassian",
+   "first_seen_at": "2026-11-25T12:51:11Z",
+   "is_remote": true,
+   "location": "Bengaluru - India - Bengaluru, 560071 India, Remote - Remote",
+   "title": "Principal Software Engineer - Encryption"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/323840?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
@@ -363,7 +363,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/72987?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T06:11:24Z",
    "company": "Twilio",
    "company_page_url": "https://instantjobsalert.com/companies/twilio",
    "first_seen_at": "2026-11-22T01:31:26Z",
@@ -992,106 +992,6 @@
    "title": "Sr Systems Engineer"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/49978?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "SASE Desktop Client Software Developer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49977?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "SASE Firewall SW Developer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49976?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "Sr Engineer II, Software Development - Switch"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49974?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "Staff Engineer I - Software Development Insight"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49973?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "Senior Engineer I, Software Development - Insight"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49959?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "Senior Engineer I, Software Development - Insight QA"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49958?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "Engineer III, Software Development - Smart Switch-QA"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49944?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "Sr QA Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49942?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "Staff  Engineer II - Software Development"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/49939?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "NETGEAR",
-   "company_page_url": "https://instantjobsalert.com/companies/netgear",
-   "first_seen_at": "2026-11-22T00:13:26Z",
-   "is_remote": true,
-   "location": "Bengaluru, India",
-   "title": "SASE Firewall QA Automation Engineer"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/49561?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
    "closed_at": null,
    "company": "Neo4j",
@@ -1100,16 +1000,6 @@
    "is_remote": true,
    "location": "Remote: India",
    "title": "Cloud Operations Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/48555?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": "2026-11-27T02:28:49Z",
-   "company": "Motive",
-   "company_page_url": "https://instantjobsalert.com/companies/motive",
-   "first_seen_at": "2026-11-22T00:08:26Z",
-   "is_remote": true,
-   "location": "India - Remote",
-   "title": "Senior Salesforce Engineer - CPQ"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/48247?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
@@ -1233,7 +1123,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/42104?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T06:09:04Z",
    "company": "Juniper Square",
    "company_page_url": "https://instantjobsalert.com/companies/juniper-square",
    "first_seen_at": "2026-11-21T23:38:57Z",
@@ -1990,16 +1880,6 @@
    "is_remote": true,
    "location": "Remote - Bengaluru, India",
    "title": "Senior Staff Software Engineer, Payments"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/461?c=github&utm_source=github&utm_campaign=remote-from-india-jobs",
-   "closed_at": null,
-   "company": "Notion",
-   "company_page_url": "https://instantjobsalert.com/companies/notion",
-   "first_seen_at": "2026-11-21T12:05:00Z",
-   "is_remote": true,
-   "location": "Hyderabad, India",
-   "title": "Forward Deployed Engineer, India"
   }
  ]
 }
